@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="GlobalLive — an adults-only live creator platform prototype.">
+  <title>GlobalLive — Live Creator Platform</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="age-gate" class="gate">
+    <div class="gate-card">
+      <div class="brand-mark">G<span>•</span>L</div>
+      <p class="eyebrow">ADULTS ONLY</p>
+      <h1>Welcome to <span>GlobalLive</span></h1>
+      <p class="muted">This prototype is intended only for adults aged 18 or older (or the higher age required in your location).</p>
+      <label class="check-row"><input id="age-check" type="checkbox"> I confirm that I meet the legal age requirement where I live.</label>
+      <button id="enter-site" class="btn primary full" disabled>Enter site</button>
+      <p class="tiny muted">Demo only. This age prompt is not a legally sufficient age-verification system.</p>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#" data-view="home"><span class="brand-mark small">G<span>•</span>L</span> Global<span>Live</span></a>
+    <nav class="main-nav">
+      <a href="#" data-view="home" class="active">Discover</a>
+      <a href="#" data-view="creators">Creators</a>
+      <a href="#" data-view="how">How it works</a>
+    </nav>
+    <div class="header-actions">
+      <span class="demo-pill">DEMO MODE</span>
+      <button class="btn ghost" id="login-open">Log in</button>
+      <button class="btn primary" id="signup-open">Join now</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home-view" class="view">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> THE GLOBAL CREATOR COMMUNITY</p>
+          <h1>Go live.<br><span>Connect globally.</span></h1>
+          <p class="hero-text">A creator-first live platform concept with real-time community features, virtual gifts and transparent earnings.</p>
+          <div class="hero-actions">
+            <button class="btn primary large" id="hero-join">Create an account <span>↗</span></button>
+            <button class="btn secondary large" data-view="creators">Explore creators</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>18+</strong><span>Adults only</span></div>
+            <div><strong>Global</strong><span>Community concept</span></div>
+            <div><strong>80/20</strong><span>Demo split</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="live-card">
+            <div class="live-preview"><div class="preview-glow"></div><div class="preview-avatar">✦</div><span class="live-tag"><i></i> LIVE DEMO</span><span class="viewers">◉ 128</span></div>
+            <div class="live-info"><div><b>Creator spotlight</b><p>Live room preview</p></div><span class="avatar-mini">GL</span></div>
+          </div>
+          <div class="float-chip chip-top">✦ Creator rewards</div>
+          <div class="float-chip chip-bottom">♡ Community first</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><div><p class="eyebrow">ON AIR NOW</p><h2>Featured live rooms</h2></div><button class="text-btn" data-view="creators">View all creators →</button></div>
+        <div id="room-grid" class="room-grid"></div>
+      </section>
+      <section class="feature-strip">
+        <div><span class="feature-icon">◉</span><h3>Live experiences</h3><p>Public rooms, private-room concepts and live chat UI.</p></div>
+        <div><span class="feature-icon">◇</span><h3>Creator rewards</h3><p>Virtual gifts and a transparent demo earnings ledger.</p></div>
+        <div><span class="feature-icon">⌂</span><h3>Safer community</h3><p>Age checks, reporting flows and moderation tools planned in.</p></div>
+      </section>
+    </section>
+
+    <section id="creators-view" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">MEET THE COMMUNITY</p><h1>Discover <span>creators</span></h1><p class="muted">Sample profiles for the prototype. No real streams are being broadcast.</p></div>
+      <div id="creator-grid" class="room-grid"></div>
+    </section>
+
+    <section id="how-view" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">A SIMPLE CREATOR ECONOMY</p><h1>How <span>GlobalLive</span> works</h1></div>
+      <div class="how-grid">
+        <article class="panel"><b class="step">01</b><h3>Create an account</h3><p>Register as a viewer or apply to become a creator. Real launch must verify age and identity before creator access.</p></article>
+        <article class="panel"><b class="step">02</b><h3>Go live</h3><p>Creators use a camera and microphone to broadcast. This starter shows the interface only; video transport is not connected.</p></article>
+        <article class="panel"><b class="step">03</b><h3>Receive gifts</h3><p>Viewers can send demo gifts. A real platform needs an approved adult-content payment provider.</p></article>
+      </div>
+      <div class="notice"><b>Before public launch:</b> implement robust age and identity verification, consent and performer records, moderation and takedown processes, regional legal review, privacy/security controls, and payment-provider approval. Do not accept real payments in this demo.</div>
+    </section>
+
+    <section id="studio-view" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">CREATOR TOOLS</p><h1>Creator <span>studio</span></h1><p class="muted">A local demonstration of the creator dashboard.</p></div>
+      <div class="dashboard-grid">
+        <div class="panel balance-panel"><p class="eyebrow">DEMO AVAILABLE BALANCE</p><h2 id="creator-balance">$24.50</h2><p class="muted">Illustrative only — not withdrawable funds.</p><button class="btn secondary" id="withdraw-demo">Request demo payout</button></div>
+        <div class="panel"><p class="eyebrow">YOUR CHANNEL</p><h3 id="studio-name">New Creator</h3><p class="muted">Complete identity and age verification before enabling real broadcasting.</p><button class="btn primary" id="start-live">Open live room demo</button></div>
+      </div>
+      <div class="panel table-panel"><div class="section-heading"><h3>Recent demo activity</h3><span class="demo-pill">SAMPLE DATA</span></div><div id="activity-list" class="activity-list"></div></div>
+    </section>
+
+    <section id="admin-view" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">PLATFORM MANAGEMENT</p><h1>Admin <span>overview</span></h1><p class="muted">Prototype-only controls and sample figures.</p></div>
+      <div class="admin-stats"><div class="panel"><span>Demo users</span><b>1,284</b></div><div class="panel"><span>Creator applications</span><b>36</b></div><div class="panel"><span>Demo tips</span><b>$842.00</b></div><div class="panel"><span>Platform share (20%)</span><b>$168.40</b></div></div>
+      <div class="notice">Admin access is simulated in this browser prototype. A production admin panel must use server-side authentication, role permissions, audit logs and secure moderation workflows.</div>
+    </section>
+  </main>
+
+  <footer><div class="brand"><span class="brand-mark small">G<span>•</span>L</span> Global<span>Live</span></div><p>Adults-only platform concept · Demo version · © 2026 GlobalLive</p><div><a href="#" data-view="how">Safety & rules</a><a href="#" id="report-link">Report a concern</a></div></footer>
+
+  <div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" id="modal-close">×</button><div id="modal-content"></div></div></div>
+  <div id="toast" class="toast"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
